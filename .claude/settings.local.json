@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run build:*)",
+      "Bash(pip install:*)",
+      "Bash(pytest:*)",
+      "Bash(python3 -m pip install:*)",
+      "Bash(find:*)",
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "Bash(uvicorn:*)",
+      "Bash(sudo apt-get update:*)",
+      "Bash(sudo apt-get install:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker compose up:*)",
+      "Bash(apt list:*)",
+      "Bash(curl:*)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(cat:*)",
+      "Bash(npm run dev)"
+    ]
+  }
+}
